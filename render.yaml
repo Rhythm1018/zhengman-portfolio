@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: zhengman-portfolio
+    runtime: static
+    plan: free
+    buildCommand: echo "Static portfolio ready"
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
