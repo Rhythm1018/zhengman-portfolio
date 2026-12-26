@@ -2,7 +2,6 @@ services:
   - type: web
     name: zhengman-portfolio
     runtime: static
-    plan: free
     buildCommand: echo "Static portfolio ready"
     staticPublishPath: .
     pullRequestPreviewsEnabled: false
